@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<moje_hobby nazwa="Szachy">
+    <meta>
+        <opis autor="Student">Szachy to gra strategiczna dla dwóch graczy.</opis>
+        <fazy_gry>
+            <faza id="f1">Otwarcie</faza>
+            <faza id="f2">Gra środkowa</faza>
+            <faza id="f3">Zakończenie</faza>
+        </fazy_gry>
+        <zrodla>
+            <link url="https://www.fide.com">Międzynarodowa Federacja Szachowa</link>
+            <link url="https://www.chess.com">Chess.com - Graj online</link>
+        </zrodla>
+    </meta>
+
+    <figury>
+        <figura kolor="bialy">
+            <nazwa>Pionek</nazwa>
+            <wartosc>1</wartosc>
+            <grafika>pionek.jpg</grafika>
+        </figura>
+        <figura kolor="czarny">
+            <nazwa>Pionek</nazwa>
+            <wartosc>1</wartosc>
+            <grafika>pionek2.jpg</grafika>
+        </figura>
+        <figura kolor="bialy">
+            <nazwa>Skoczek</nazwa>
+            <wartosc>3.00</wartosc>
+            <grafika>skoczek.jpg</grafika>
+        </figura>
+         <figura kolor="czarny">
+            <nazwa>Skoczek</nazwa>
+            <wartosc>3.00</wartosc>
+            <grafika>skoczek2.jpg</grafika>
+        </figura>
+        <figura kolor="bialy">
+            <nazwa>Goniec</nazwa>
+            <wartosc>3.00</wartosc>
+            <grafika>goniec.jpg</grafika>  
+        </figura>
+        <figura kolor="czarny">
+            <nazwa>Goniec</nazwa>
+            <wartosc>3.00</wartosc>
+            <grafika>goniec2.jpg</grafika>
+        </figura>
+        <figura kolor="bialy">
+            <nazwa>Wieża</nazwa>
+            <wartosc>5</wartosc>
+            <grafika>wieza.jpg</grafika>
+        </figura>
+        <figura kolor="czarny">
+            <nazwa>Wieża</nazwa>
+            <wartosc>5</wartosc>
+            <grafika>wieza2.jpg</grafika>
+
+        </figura>
+        <figura kolor="bialy">
+            <nazwa>Hetman</nazwa>
+            <wartosc>9</wartosc>
+            <grafika>hetman.jpg</grafika>
+        </figura>
+        <figura kolor="czarny">
+            <nazwa>Hetman</nazwa>
+            <wartosc>9</wartosc>
+            <grafika>hetman2.jpg</grafika>
+        </figura>
+        <figura kolor="bialy">
+            <nazwa>Król</nazwa>
+            <wartosc>∞</wartosc>
+            <grafika>krol.jpg</grafika>
+        </figura>
+        <figura kolor="czarny">
+            <nazwa>Król</nazwa>
+            <wartosc>∞</wartosc>
+            <grafika>krol2.jpg</grafika>
+        </figura>
+    </figury>
+
+    <otwarcia>
+        <otwarcie typ="Debiut">Partia Hiszpańska</otwarcie>
+        <otwarcie typ="Obrona">Obrona Sycylijska</otwarcie>
+        <otwarcie typ="Gambit">Gambit Hetmański</otwarcie>
+        <otwarcie typ="Obrona">Obrona Caro-Kann</otwarcie>
+        <otwarcie typ="Debiut">Partia Włoska</otwarcie>
+        <otwarcie typ="Gambit">Gambit Królewski</otwarcie>
+        <otwarcie typ="Obrona">Obrona Francuska</otwarcie>
+        <otwarcie typ="Debiut">Partia Angielska</otwarcie>
+        <otwarcie typ="Obrona">Obrona Indyjska</otwarcie>
+        <otwarcie typ="Gambit">Gambit Szkocki</otwarcie>
+        <otwarcie typ="Debiut">Partia Wiedeńska</otwarcie>
+        <otwarcie typ="Obrona">Obrona Holenderska</otwarcie>
+        <otwarcie typ="Gambit">Gambit Wiedeński</otwarcie>
+    </otwarcia>
+
+    <top_gracze>
+        <gracz ranking="2853">Magnus Carlsen</gracz>
+        <gracz ranking="2804">Hikaru Nakamura</gracz>
+        <gracz ranking="2790">Fabiano Caruana</gracz>
+        <gracz ranking="2785">Ding Liren</gracz>
+        <gracz ranking="2778">Ian Nepomniachtchi</gracz>
+        <gracz ranking="2773">Levon Aronian</gracz>
+        <gracz ranking="2765">Anish Giri</gracz>
+        <gracz ranking="2760">Wesley So</gracz>
+        <gracz ranking="2758">Teimour Radjabov</gracz>
+        <gracz ranking="2755">Shakhriyar Mamedyarov</gracz>
+        <gracz ranking="2753">Maxime Vachier-Lagrave</gracz>
+        <gracz ranking="2748">Alexander Grischuk</gracz>
+        <gracz ranking="2745">Sergey Karjakin</gracz>
+        <gracz ranking="2740">Viswanathan Anand</gracz>
+    </top_gracze>
+
+    <system_tytulow>
+        <tytul min_elo="2500">Arcymistrz (GM)</tytul>
+        <tytul min_elo="2400">Mistrz Międzynarodowy (IM)</tytul>
+        <tytul min_elo="2300">Mistrz FIDE (FM)</tytul>
+        <tytul min_elo="2200">Kandydat na Mistrza FIDE (CM)</tytul>
+        <tytul min_elo="2200">Mistrz Krajowy (m)</tytul>
+        <tytul min_elo="2000">Kandydat na Mistrza krajowego (k)</tytul>
+        <tytul min_elo="1800">Kategoria I</tytul>
+        <tytul min_elo="1600">Kategoria II</tytul>
+        <tytul min_elo="1400">Kategoria III</tytul>
+        <tytul min_elo="1200">Kategoria IV</tytul>
+        <tytul min_elo="1100">Kategoria V</tytul>
+    </system_tytulow>
+
+</moje_hobby>
